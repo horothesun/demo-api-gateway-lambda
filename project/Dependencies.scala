@@ -13,7 +13,7 @@ object Dependencies {
 
     val awsLambdaCore = "1.4.1"
 
-    val awsLambdaEvents = "3.16.1"
+    val awsLambdaEvents = "3.17.0"
 
     val logbackClassic = "1.6.8"
 
