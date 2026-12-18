@@ -15,7 +15,7 @@ object Dependencies {
 
     val awsLambdaEvents = "3.17.0"
 
-    val logbackClassic = "1.6.8"
+    val logbackClassic = "1.6.10"
 
     val munitScalaCheck = "1.3.1"
 
