@@ -5,7 +5,7 @@ object Dependencies {
 
   object Version {
 
-    val catsEffect = "3.7.1"
+    val catsEffect = "3.7.2"
 
     val betterMonadicFor = "0.3.1"
 
